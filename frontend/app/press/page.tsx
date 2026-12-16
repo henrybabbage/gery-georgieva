@@ -116,18 +116,36 @@ export default async function PressPage() {
       )}
       <div className="flex w-full items-baseline justify-between">
         <SiteCopyright />
-        <a
-          href="https://www.contiguous.studio/"
-          target="_blank"
-          rel="noopener noreferrer"
+        <span
           className={
-            'text-base text-[var(--color-ink)] whitespace-nowrap ' +
-            'transition-opacity hover:opacity-80 ' +
-            'focus-visible:outline-2 focus-visible:outline-offset-2'
+            'text-base text-[var(--color-ink)] whitespace-nowrap'
           }
         >
-          Site by Contiguous Studio
-        </a>
+          Site by{' '}
+          <a
+            href="https://www.contiguous.studio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={
+              'transition-opacity hover:opacity-80 ' +
+              'focus-visible:outline-2 focus-visible:outline-offset-2'
+            }
+          >
+            Contiguous Studio
+          </a>
+          {' and '}
+          <a
+            href="https://www.henrybabbage.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={
+              'transition-opacity hover:opacity-80 ' +
+              'focus-visible:outline-2 focus-visible:outline-offset-2'
+            }
+          >
+            Henry Babbage
+          </a>
+        </span>
       </div>
     </div>
   )
